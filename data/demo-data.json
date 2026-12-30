@@ -1,0 +1,480 @@
+{
+  "projects": [
+    {
+      "id": "PRJ-001",
+      "name": "Aurelia Residences",
+      "location": "DHA Phase 8, Lahore",
+      "type": "High-rise",
+      "units": 56,
+      "sold": 18,
+      "status": "Active"
+    },
+    {
+      "id": "PRJ-002",
+      "name": "Palm Vista Enclave",
+      "location": "Bahria Town, Lahore",
+      "type": "Housing society",
+      "units": 240,
+      "sold": 96,
+      "status": "Active"
+    },
+    {
+      "id": "PRJ-003",
+      "name": "The Meridian Offices",
+      "location": "Gulberg III, Lahore",
+      "type": "Commercial",
+      "units": 42,
+      "sold": 11,
+      "status": "Planning"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "AR-0801",
+      "project": "Aurelia Residences",
+      "type": "Apartment",
+      "block": "Tower A",
+      "floor": "08",
+      "size": "1,620 sq ft",
+      "price": 28500000,
+      "status": "Available",
+      "customer": ""
+    },
+    {
+      "id": "AR-0802",
+      "project": "Aurelia Residences",
+      "type": "Apartment",
+      "block": "Tower A",
+      "floor": "08",
+      "size": "1,420 sq ft",
+      "price": 24900000,
+      "status": "Reserved",
+      "customer": "Hassan Ali"
+    },
+    {
+      "id": "AR-0901",
+      "project": "Aurelia Residences",
+      "type": "Apartment",
+      "block": "Tower A",
+      "floor": "09",
+      "size": "1,620 sq ft",
+      "price": 29200000,
+      "status": "Sold",
+      "customer": "Sara Ahmed"
+    },
+    {
+      "id": "PV-A-014",
+      "project": "Palm Vista Enclave",
+      "type": "Plot",
+      "block": "Block A",
+      "floor": "\u2014",
+      "size": "5 Marla",
+      "price": 8500000,
+      "status": "Available",
+      "customer": ""
+    },
+    {
+      "id": "PV-B-028",
+      "project": "Palm Vista Enclave",
+      "type": "Plot",
+      "block": "Block B",
+      "floor": "\u2014",
+      "size": "10 Marla",
+      "price": 14500000,
+      "status": "Available",
+      "customer": ""
+    },
+    {
+      "id": "MO-1102",
+      "project": "The Meridian Offices",
+      "type": "Office",
+      "block": "Tower 1",
+      "floor": "11",
+      "size": "950 sq ft",
+      "price": 19800000,
+      "status": "Reserved",
+      "customer": "Bilal Khan"
+    }
+  ],
+  "leads": [
+    {
+      "id": "LD-1048",
+      "name": "Ayesha Malik",
+      "phone": "+92 300 1234567",
+      "source": "Website",
+      "interest": "Aurelia \u00b7 2 Bed",
+      "stage": "New",
+      "assigned": "Usman R."
+    },
+    {
+      "id": "LD-1047",
+      "name": "Hassan Ali",
+      "phone": "+92 321 5550182",
+      "source": "Instagram",
+      "interest": "Aurelia \u00b7 3 Bed",
+      "stage": "Qualified",
+      "assigned": "Mariam S."
+    },
+    {
+      "id": "LD-1046",
+      "name": "Bilal Khan",
+      "phone": "+92 333 9012234",
+      "source": "Referral",
+      "interest": "Meridian \u00b7 Office",
+      "stage": "Visit booked",
+      "assigned": "Usman R."
+    },
+    {
+      "id": "LD-1045",
+      "name": "Fatima Noor",
+      "phone": "+92 312 4498700",
+      "source": "Property portal",
+      "interest": "Palm Vista \u00b7 5 Marla",
+      "stage": "Negotiation",
+      "assigned": "Ali H."
+    },
+    {
+      "id": "LD-1044",
+      "name": "Omar Farooq",
+      "phone": "+92 300 8123344",
+      "source": "Facebook",
+      "interest": "Aurelia \u00b7 2 Bed",
+      "stage": "New",
+      "assigned": "Mariam S."
+    },
+    {
+      "id": "LD-1043",
+      "name": "Sara Ahmed",
+      "phone": "+92 321 4449021",
+      "source": "Walk-in",
+      "interest": "Aurelia \u00b7 2 Bed",
+      "stage": "Won",
+      "assigned": "Ali H."
+    }
+  ],
+  "customers": [
+    {
+      "id": "CUS-0021",
+      "name": "Hassan Ali",
+      "phone": "+92 321 5550182",
+      "email": "hassan@example.com",
+      "cnic": "35202-1234567-1",
+      "project": "Aurelia Residences",
+      "unit": "AR-0802",
+      "status": "Active"
+    },
+    {
+      "id": "CUS-0020",
+      "name": "Sara Ahmed",
+      "phone": "+92 321 4449021",
+      "email": "sara@example.com",
+      "cnic": "35202-7654321-8",
+      "project": "Aurelia Residences",
+      "unit": "AR-0901",
+      "status": "Active"
+    },
+    {
+      "id": "CUS-0019",
+      "name": "Bilal Khan",
+      "phone": "+92 333 9012234",
+      "email": "bilal@example.com",
+      "cnic": "35202-1122334-5",
+      "project": "The Meridian Offices",
+      "unit": "MO-1102",
+      "status": "Active"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BK-2026-014",
+      "customer": "Hassan Ali",
+      "unit": "AR-0802",
+      "project": "Aurelia Residences",
+      "date": "2026-12-22",
+      "amount": 2500000,
+      "status": "Reserved"
+    },
+    {
+      "id": "BK-2026-013",
+      "customer": "Sara Ahmed",
+      "unit": "AR-0901",
+      "project": "Aurelia Residences",
+      "date": "2026-12-18",
+      "amount": 5000000,
+      "status": "Confirmed"
+    },
+    {
+      "id": "BK-2026-012",
+      "customer": "Bilal Khan",
+      "unit": "MO-1102",
+      "project": "The Meridian Offices",
+      "date": "2026-12-16",
+      "amount": 1800000,
+      "status": "Pending"
+    }
+  ],
+  "installments": [
+    {
+      "id": "INS-00281",
+      "customer": "Hassan Ali",
+      "unit": "AR-0802",
+      "due": "2027-01-05",
+      "amount": 450000,
+      "paid": 0,
+      "status": "Upcoming"
+    },
+    {
+      "id": "INS-00280",
+      "customer": "Sara Ahmed",
+      "unit": "AR-0901",
+      "due": "2026-12-25",
+      "amount": 520000,
+      "paid": 520000,
+      "status": "Paid"
+    },
+    {
+      "id": "INS-00279",
+      "customer": "Bilal Khan",
+      "unit": "MO-1102",
+      "due": "2026-12-20",
+      "amount": 380000,
+      "paid": 0,
+      "status": "Overdue"
+    },
+    {
+      "id": "INS-00278",
+      "customer": "Hassan Ali",
+      "unit": "AR-0802",
+      "due": "2026-12-10",
+      "amount": 450000,
+      "paid": 450000,
+      "status": "Paid"
+    }
+  ],
+  "payments": [
+    {
+      "id": "RCT-00981",
+      "customer": "Sara Ahmed",
+      "date": "2026-12-28",
+      "method": "Bank transfer",
+      "reference": "TRX-88102",
+      "amount": 520000,
+      "status": "Verified"
+    },
+    {
+      "id": "RCT-00980",
+      "customer": "Hassan Ali",
+      "date": "2026-12-27",
+      "method": "Cash",
+      "reference": "CASH-2241",
+      "amount": 450000,
+      "status": "Verified"
+    },
+    {
+      "id": "RCT-00979",
+      "customer": "Bilal Khan",
+      "date": "2026-12-26",
+      "method": "Cheque",
+      "reference": "CHQ-1058",
+      "amount": 380000,
+      "status": "Pending"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "EXP-0041",
+      "category": "Marketing",
+      "description": "Digital campaign \u00b7 December",
+      "date": "2026-12-24",
+      "amount": 185000,
+      "status": "Approved"
+    },
+    {
+      "id": "EXP-0040",
+      "category": "Utilities",
+      "description": "Office utilities",
+      "date": "2026-12-22",
+      "amount": 42000,
+      "status": "Approved"
+    },
+    {
+      "id": "EXP-0039",
+      "category": "Operations",
+      "description": "Site office supplies",
+      "date": "2026-12-20",
+      "amount": 68000,
+      "status": "Pending"
+    }
+  ],
+  "commissions": [
+    {
+      "id": "COM-0108",
+      "dealer": "Usman Realty",
+      "booking": "BK-2026-013",
+      "basis": "2.0%",
+      "earned": 570000,
+      "paid": 285000,
+      "status": "Part paid"
+    },
+    {
+      "id": "COM-0107",
+      "dealer": "Prime Property Hub",
+      "booking": "BK-2026-012",
+      "basis": "1.5%",
+      "earned": 297000,
+      "paid": 0,
+      "status": "Pending"
+    },
+    {
+      "id": "COM-0106",
+      "dealer": "Mariam Associates",
+      "booking": "BK-2026-011",
+      "basis": "2.0%",
+      "earned": 420000,
+      "paid": 420000,
+      "status": "Paid"
+    }
+  ],
+  "marketing": [
+    {
+      "id": "CMP-021",
+      "name": "Aurelia Year End Campaign",
+      "channel": "Meta Ads",
+      "budget": 450000,
+      "leads": 86,
+      "conversions": 5,
+      "status": "Active"
+    },
+    {
+      "id": "CMP-020",
+      "name": "Palm Vista Launch",
+      "channel": "Google Ads",
+      "budget": 300000,
+      "leads": 54,
+      "conversions": 4,
+      "status": "Active"
+    },
+    {
+      "id": "CMP-019",
+      "name": "Meridian Corporate Outreach",
+      "channel": "Email",
+      "budget": 85000,
+      "leads": 21,
+      "conversions": 2,
+      "status": "Completed"
+    }
+  ],
+  "construction": [
+    {
+      "id": "WO-081",
+      "project": "Aurelia Residences",
+      "work": "Facade & glazing",
+      "vendor": "Urban Build Co.",
+      "budget": 12500000,
+      "progress": "72%",
+      "status": "In progress"
+    },
+    {
+      "id": "WO-080",
+      "project": "Palm Vista Enclave",
+      "work": "Roads & infrastructure",
+      "vendor": "Civic Works Ltd.",
+      "budget": 8900000,
+      "progress": "48%",
+      "status": "In progress"
+    }
+  ],
+  "documents": [
+    {
+      "id": "DOC-101",
+      "name": "Aurelia project brochure.pdf",
+      "category": "Marketing",
+      "related": "Aurelia Residences",
+      "date": "2026-12-20",
+      "status": "Approved"
+    },
+    {
+      "id": "DOC-100",
+      "name": "Booking agreement \u00b7 AR-0802",
+      "category": "Agreement",
+      "related": "Hassan Ali",
+      "date": "2026-12-22",
+      "status": "Signed"
+    },
+    {
+      "id": "DOC-099",
+      "name": "Palm Vista site plan.pdf",
+      "category": "Planning",
+      "related": "Palm Vista Enclave",
+      "date": "2026-12-15",
+      "status": "Approved"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "INV-2026-081",
+      "customer": "Hassan Ali",
+      "type": "Booking invoice",
+      "date": "2026-12-22",
+      "due": "2026-12-29",
+      "amount": 2500000,
+      "credit": 0,
+      "status": "Issued"
+    },
+    {
+      "id": "INV-2026-080",
+      "customer": "Sara Ahmed",
+      "type": "Installment invoice",
+      "date": "2026-12-20",
+      "due": "2026-12-25",
+      "amount": 520000,
+      "credit": 0,
+      "status": "Paid"
+    },
+    {
+      "id": "CRN-2026-014",
+      "customer": "Bilal Khan",
+      "type": "Credit note",
+      "date": "2026-12-26",
+      "due": "\u2014",
+      "amount": 50000,
+      "credit": 50000,
+      "status": "Approved"
+    }
+  ],
+  "enquiries": [],
+  "team": [
+    {
+      "id": "USR-01",
+      "name": "Alex Morgan",
+      "email": "admin@vista.demo",
+      "role": "Administrator",
+      "access": "All modules",
+      "status": "Active"
+    },
+    {
+      "id": "USR-02",
+      "name": "Mariam Siddiqui",
+      "email": "mariam@vista.demo",
+      "role": "Sales Manager",
+      "access": "CRM, bookings, customers",
+      "status": "Active"
+    },
+    {
+      "id": "USR-03",
+      "name": "Usman Raza",
+      "email": "usman@vista.demo",
+      "role": "Sales Executive",
+      "access": "Assigned leads, inventory",
+      "status": "Active"
+    },
+    {
+      "id": "USR-04",
+      "name": "Ali Hassan",
+      "email": "ali@vista.demo",
+      "role": "Accounts Officer",
+      "access": "Payments, accounts, reports",
+      "status": "Active"
+    }
+  ]
+}

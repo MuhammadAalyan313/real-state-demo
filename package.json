@@ -1,0 +1,14 @@
+{
+  "name": "vista-estate-real-estate-ecosystem",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "check": "node --check server.mjs && node --check dist/site.js && node --check dist/erp/app.js && node --check dist/experience/app.js && node --check dist/experience/details.js && node --check dist/experience/software.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
